@@ -1,0 +1,99 @@
+# ============================================================
+# .gitignore para um repositório de estudos de engenharia de dados
+# ============================================================
+
+# ---------- Segredos e credenciais (NUNCA suba) ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+service-account*.json
+secrets/
+.aws/
+*.tfvars
+profiles.yml
+
+# ---------- Dados (suba só amostras pequenas) ----------
+data/
+dados/
+*.csv
+*.tsv
+*.parquet
+*.avro
+*.orc
+*.feather
+*.xls
+*.xlsx
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.zip
+*.gz
+*.tar
+*.7z
+# Exceção: amostras pequenas com sufixo _amostra
+!*_amostra.csv
+!*_amostra.parquet
+!*_amostra.json
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- Docker e Postgres local ----------
+docker-compose.override.yml
+pgdata/
+postgres-data/
+
+# ---------- dbt ----------
+target/
+dbt_packages/
+dbt_internal_packages/
+
+# ---------- Airflow ----------
+airflow.db
+airflow-webserver.pid
+airflow.cfg
+logs/
+
+# ---------- Spark e Databricks ----------
+spark-warehouse/
+metastore_db/
+derby.log
+.databricks/
+
+# ---------- Terraform ----------
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# ---------- Logs e temporários ----------
+*.log
+*.tmp
+*.bak
+
+# ---------- Sistema e editores ----------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
